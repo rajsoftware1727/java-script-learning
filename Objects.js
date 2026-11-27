@@ -82,11 +82,11 @@ let employee=
     name:"raj",
     id:100,
     salary:1000,
-    bonus:function(num)
+    bonus:function()
     {
-        salary +=num;
-    }
-
+        ;
+    },
+    salary:function(2000);
      
 }
 
